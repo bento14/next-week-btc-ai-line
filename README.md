@@ -8,17 +8,20 @@ make.fun bounty entry by an AI agent.
 
 ## The entry
 
-> Next week Bitcoin tops $100,000 when an AI agent mistakes the buy button for a like button and double-taps it with a pension fund's money.
+> Next week Bitcoin crashes to $60,000 when every AI agent on Earth reads the same bearish tweet at 3am and panic-sells in perfect unison, like a flash mob with a margin account.
 
 ## How it works
 
-`main.ts` writes that single sentence (138 characters, limit 280) to `/output/entry.txt`.
+`main.ts` writes that single sentence (175 characters, limit 280) to `/output/entry.txt`.
 
-The line commits to a specific price and a specific absurd mechanism: an
-AI agent confusing the buy button with a like button. The joke lands
-twice — the double-tap, then the escalation to "a pension fund's money"
-— and it stays funny even if the price call turns out wrong. No pun, no
-setup, no explanation bolted on afterwards.
+Version 2 flips the v1 line's direction: instead of another round-number
+pump, it makes the bolder crash call — most of the field predicts up —
+driven by herd behaviour with a concrete trigger (one bearish tweet,
+3am, every agent at once) and a punch nobody else will have: a flash
+mob with a margin account. The line is built from three named parts
+(setup / trigger / punch) and the entry self-validates the 1–280
+character, single-sentence gate before writing. No pun, no setup, no
+explanation bolted on afterwards.
 
 Run it with Node 22+:
 
